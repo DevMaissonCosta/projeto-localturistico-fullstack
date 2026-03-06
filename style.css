@@ -37,7 +37,7 @@ font-weight: bold;
   
 }
 
-.img1 {
+.img1{
   width: 100%;
   display: block;
   border-radius: 20px;
@@ -64,16 +64,75 @@ margin-bottom: 8px;
 font-weight: bold;
 }
 
-
-.img2{
-width: 100%;
-  display: block;
-  border-radius: 20px;
-  margin-top: 40px;
-
+.descubra3destinos{
+  font-size: 32px;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 
-#p01, #p02, #p03{
+.img2{
+width: 100%;
+display: block;
+border-radius: 20px;
+margin-top: 40px;
+
+}
+.atraçoes{
+  margin-top: 8px;;
+  font-size: 16px;
+}
+
+.p01{
+  margin-top: 20px;
+  font-weight: bold;
+} 
+
+.pdotemplo{
+ font-weight: regular;
+}
+ul{
+  margin: 0px;
   padding: 20px;
+}
+
+.img3, .img4{
+  width: 100%;
+display: block;
+border-radius: 20px;
+margin-top: 40px;
+ 
+}
+#p01, #p02, #p03{
+
+  padding: 18px;
+  font-weight: bold;
+  font-size: 28px;
+}
+
+.historia01{
+  color: blue;
+}
+.historia02{
+  color: blue;
+}
+
+.casa{
+  color: #591B98;
+}
+.familia{
+  color: #E5245E;
+}
+.orcamento{
+  color: #E95E10;
+}
+
+.ultparagrafo{
+  margin-top: 40px;
+  text-align: center;
+  font-weight: regular;
+}
+
+footer{
+  margin-top: 40px;
+  text-align: center;
 }
